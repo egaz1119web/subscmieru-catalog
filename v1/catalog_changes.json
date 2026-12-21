@@ -1,8 +1,24 @@
 {
   "schemaVersion": 1,
-  "version": 9,
-  "updatedAt": "2026-11-21",
+  "version": 10,
+  "updatedAt": "2026-12-22",
   "changes": [
+    {
+      "serviceId": "ahamo",
+      "kind": "PLAN_RENAMED",
+      "plan": "〜40GB",
+      "old": 2970,
+      "new": 3135,
+      "oldCurrency": "JPY",
+      "currency": "JPY",
+      "oldCycle": "MONTHLY",
+      "cycle": "MONTHLY",
+      "serviceName": "ahamo",
+      "category": "LIFE",
+      "oldPlan": "月額プラン",
+      "domain": "ahamo.com",
+      "since": "2026-12-22"
+    },
     {
       "serviceId": "netflix",
       "kind": "PRICE_UP",
