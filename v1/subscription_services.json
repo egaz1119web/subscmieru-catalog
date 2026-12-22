@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 9,
-  "updatedAt": "2026-11-21",
+  "version": 10,
+  "updatedAt": "2026-12-22",
   "services": [
     {
       "id": "netflix",
@@ -2726,8 +2726,8 @@
       "domain": "ahamo.com",
       "plans": [
         {
-          "name": "月額プラン",
-          "price": 2970,
+          "name": "〜40GB",
+          "price": 3135,
           "cycle": "MONTHLY"
         }
       ]
